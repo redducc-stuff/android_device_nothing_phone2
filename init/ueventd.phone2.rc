@@ -3,3 +3,7 @@
 
 # eSE permissions
 /dev/st54spi_gpio         0660   system     system
+
+# Fingerprint: FOD illumination. The display driver can create this node after
+# "on init", so let ueventd set the owner whenever it appears.
+/sys/devices/platform/soc/soc:qcom,dsi-display-primary  force_fod_ui  0644  system  system
