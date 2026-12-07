@@ -1,0 +1,11 @@
+#
+# Copyright (C) 2026 The PenguinOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Battery Saver and game loading CPU limits
+allow hal_power_default sysfs_devices_system_cpu:file rw_file_perms;
+
+# Battery Saver GPU cap (max_pwrlevel) and the Laminar GPU floor (devfreq/min_freq)
+allow hal_power_default vendor_sysfs_kgsl:file w_file_perms;
+allow hal_power_default vendor_sysfs_kgsl:lnk_file read;

@@ -294,6 +294,9 @@ PRODUCT_PACKAGES += \
 # Partitions - Vendor
 ENABLE_VENDOR_IMAGE := true
 
+# Power: Battery Saver caps and game loading boosts in the Rust power HAL
+$(call soong_config_set,qti_power,mode_ext,//device/nothing/phone2:libpower_ext_phone2)
+
 # Powershare
 PRODUCT_PACKAGES += \
     vendor.aospa.powershare-service
